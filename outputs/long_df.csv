@@ -1,0 +1,327 @@
+date,dimension,value,file
+2025-01-15,Performance-Approach,0.8533333333333334,response_data_20250115_initial_assessment.json
+2025-01-15,Performance-Avoidance,0.84,response_data_20250115_initial_assessment.json
+2025-01-15,Cognitive Skills,0.9,response_data_20250115_initial_assessment.json
+2025-01-15,Cognitive Skills,0.7799999999999999,response_data_20250115_initial_assessment.json
+2025-01-15,Cognitive Skills,0.8433333333333334,response_data_20250115_initial_assessment.json
+2025-01-15,Behavioral Manifestation,0.79,response_data_20250115_initial_assessment.json
+2025-01-15,Behavioral Manifestation,0.8066666666666666,response_data_20250115_initial_assessment.json
+2025-01-15,Behavioral Manifestation,0.8300000000000001,response_data_20250115_initial_assessment.json
+2025-01-15,Empathy,0.9333333333333332,response_data_20250115_initial_assessment.json
+2025-01-15,Empathy,0.9233333333333333,response_data_20250115_initial_assessment.json
+2025-01-15,Empathy,0.94,response_data_20250115_initial_assessment.json
+2025-01-15,BAS Fun Seeking,0.8966666666666666,response_data_20250115_initial_assessment.json
+2025-01-15,Performance-Avoidance,0.8433333333333334,response_data_20250115_initial_assessment.json
+2025-01-15,BAS Fun Seeking,0.9033333333333333,response_data_20250115_initial_assessment.json
+2025-01-15,Approach-Avoidance Style,0.8966666666666666,response_data_20250115_initial_assessment.json
+2025-01-15,Approach-Avoidance Style,0.8566666666666666,response_data_20250115_initial_assessment.json
+2025-01-15,Negative Affect,0.7000000000000001,response_data_20250115_initial_assessment.json
+2025-01-15,Self-Control,0.8466666666666667,response_data_20250115_initial_assessment.json
+2025-01-15,Self-Control,0.7733333333333334,response_data_20250115_initial_assessment.json
+2025-01-15,Reflective Observation,0.88,response_data_20250115_initial_assessment.json
+2025-01-15,Reflective Observation,0.86,response_data_20250115_initial_assessment.json
+2025-01-15,Regulation of Cognition,0.7833333333333333,response_data_20250115_initial_assessment.json
+2025-01-15,Regulation of Cognition,0.8333333333333334,response_data_20250115_initial_assessment.json
+2025-01-15,Creativity,0.7933333333333333,response_data_20250115_initial_assessment.json
+2025-01-15,Creativity,0.8433333333333334,response_data_20250115_initial_assessment.json
+2025-01-15,Approach-Avoidance Style,0.85,response_data_20250115_initial_assessment.json
+2025-01-15,Performance-Avoidance,0.8366666666666666,response_data_20250115_initial_assessment.json
+2025-01-15,BAS Fun Seeking,0.91,response_data_20250115_initial_assessment.json
+2025-01-15,Perseverance of Effort,0.7533333333333333,response_data_20250115_initial_assessment.json
+2025-01-15,Perseverance of Effort,0.8633333333333333,response_data_20250115_initial_assessment.json
+2025-01-15,Performance-Approach,0.8433333333333334,response_data_20250115_initial_assessment.json
+2025-01-15,Performance-Approach,0.8233333333333333,response_data_20250115_initial_assessment.json
+2025-01-15,Problem-Solving Confidence,0.8266666666666667,response_data_20250115_initial_assessment.json
+2025-01-15,Problem-Solving Confidence,0.8333333333333334,response_data_20250115_initial_assessment.json
+2025-01-15,Problem-Solving Confidence,0.86,response_data_20250115_initial_assessment.json
+2025-01-15,Leadership,0.8333333333333334,response_data_20250115_initial_assessment.json
+2025-01-15,Leadership,0.7633333333333333,response_data_20250115_initial_assessment.json
+2025-01-15,Compromising,0.8966666666666666,response_data_20250115_initial_assessment.json
+2025-01-15,Compromising,0.7866666666666666,response_data_20250115_initial_assessment.json
+2025-01-15,Compromising,0.84,response_data_20250115_initial_assessment.json
+2025-01-15,Peer Relationship Problems,0.7799999999999999,response_data_20250115_initial_assessment.json
+2025-01-15,Leadership,0.85,response_data_20250115_initial_assessment.json
+2025-01-15,Analysis,0.8433333333333334,response_data_20250115_initial_assessment.json
+2025-01-15,Perseverance of Effort,0.7633333333333333,response_data_20250115_initial_assessment.json
+2025-01-15,Peer Relationship Problems,0.71,response_data_20250115_initial_assessment.json
+2025-01-15,Analysis,0.9133333333333334,response_data_20250115_initial_assessment.json
+2025-01-15,Analysis,0.86,response_data_20250115_initial_assessment.json
+2025-01-15,Emotional Stability,0.7600000000000001,response_data_20250115_initial_assessment.json
+2025-01-15,Emotional Stability,0.7466666666666667,response_data_20250115_initial_assessment.json
+2025-01-15,Executive Function,0.8133333333333334,response_data_20250115_initial_assessment.json
+2025-01-15,Executive Function,0.8266666666666667,response_data_20250115_initial_assessment.json
+2025-01-15,Executive Function,0.8433333333333334,response_data_20250115_initial_assessment.json
+2025-01-15,Peer Relationship Problems,0.7999999999999999,response_data_20250115_initial_assessment.json
+2025-01-15,Emotional Stability,0.7666666666666666,response_data_20250115_initial_assessment.json
+2025-02-20,Study Aids,0.8166666666666668,response_data_20250220_follow-up_1.json
+2025-02-20,Anger Management,0.7866666666666666,response_data_20250220_follow-up_1.json
+2025-02-20,Anger Management,0.73,response_data_20250220_follow-up_1.json
+2025-02-20,Anger Management,0.7266666666666666,response_data_20250220_follow-up_1.json
+2025-02-20,Study Aids,0.8833333333333333,response_data_20250220_follow-up_1.json
+2025-02-20,Conflict,0.8733333333333334,response_data_20250220_follow-up_1.json
+2025-02-20,Abstract Conceptualization,0.8666666666666667,response_data_20250220_follow-up_1.json
+2025-02-20,Abstract Conceptualization,0.85,response_data_20250220_follow-up_1.json
+2025-02-20,Abstract Conceptualization,0.8633333333333333,response_data_20250220_follow-up_1.json
+2025-02-20,Attitude,0.8466666666666667,response_data_20250220_follow-up_1.json
+2025-02-20,Study Aids,0.8766666666666666,response_data_20250220_follow-up_1.json
+2025-02-20,Attitude,0.8300000000000001,response_data_20250220_follow-up_1.json
+2025-02-20,Open-mindedness,0.9,response_data_20250220_follow-up_1.json
+2025-02-20,Self-Testing,0.8866666666666667,response_data_20250220_follow-up_1.json
+2025-02-20,Self-Testing,0.7933333333333333,response_data_20250220_follow-up_1.json
+2025-02-20,Self-Control,0.7766666666666667,response_data_20250220_follow-up_1.json
+2025-02-20,Self-Control,0.8099999999999999,response_data_20250220_follow-up_1.json
+2025-02-20,Regulation of Cognition,0.7833333333333333,response_data_20250220_follow-up_1.json
+2025-02-20,Regulation of Cognition,0.8566666666666666,response_data_20250220_follow-up_1.json
+2025-02-20,BAS Drive,0.7999999999999999,response_data_20250220_follow-up_1.json
+2025-02-20,BAS Drive,0.8466666666666667,response_data_20250220_follow-up_1.json
+2025-02-20,Family Cohesion,0.8533333333333334,response_data_20250220_follow-up_1.json
+2025-02-20,Family Cohesion,0.8366666666666666,response_data_20250220_follow-up_1.json
+2025-02-20,Open-mindedness,0.8333333333333334,response_data_20250220_follow-up_1.json
+2025-02-20,Conflict,0.7999999999999999,response_data_20250220_follow-up_1.json
+2025-02-20,Attitude,0.7600000000000001,response_data_20250220_follow-up_1.json
+2025-02-20,Conflict,0.8533333333333334,response_data_20250220_follow-up_1.json
+2025-02-20,Family Flexibility,0.8733333333333334,response_data_20250220_follow-up_1.json
+2025-02-20,Daily Living Skills,0.8066666666666666,response_data_20250220_follow-up_1.json
+2025-02-20,Daily Living Skills,0.8066666666666666,response_data_20250220_follow-up_1.json
+2025-02-20,Care,0.7666666666666666,response_data_20250220_follow-up_1.json
+2025-02-20,Care,0.7666666666666666,response_data_20250220_follow-up_1.json
+2025-02-20,Care,0.7866666666666666,response_data_20250220_follow-up_1.json
+2025-02-20,Analyticity,0.8466666666666667,response_data_20250220_follow-up_1.json
+2025-02-20,Analyticity,0.8266666666666667,response_data_20250220_follow-up_1.json
+2025-02-20,Analyticity,0.82,response_data_20250220_follow-up_1.json
+2025-02-20,Resilience,0.7866666666666666,response_data_20250220_follow-up_1.json
+2025-02-20,Resilience,0.7466666666666667,response_data_20250220_follow-up_1.json
+2025-02-20,Cooperation,0.7399999999999999,response_data_20250220_follow-up_1.json
+2025-02-20,Cooperation,0.7433333333333333,response_data_20250220_follow-up_1.json
+2025-02-20,Cooperation,0.71,response_data_20250220_follow-up_1.json
+2025-02-20,Resilience,0.8133333333333334,response_data_20250220_follow-up_1.json
+2025-02-20,Concrete Experience,0.89,response_data_20250220_follow-up_1.json
+2025-02-20,Daily Living Skills,0.82,response_data_20250220_follow-up_1.json
+2025-02-20,Family Flexibility,0.8733333333333334,response_data_20250220_follow-up_1.json
+2025-02-20,Concrete Experience,0.8633333333333333,response_data_20250220_follow-up_1.json
+2025-02-20,Concrete Experience,0.8766666666666666,response_data_20250220_follow-up_1.json
+2025-02-20,Systematicity,0.8233333333333333,response_data_20250220_follow-up_1.json
+2025-02-20,Systematicity,0.7600000000000001,response_data_20250220_follow-up_1.json
+2025-02-20,Imagination,0.8833333333333333,response_data_20250220_follow-up_1.json
+2025-02-20,Imagination,0.84,response_data_20250220_follow-up_1.json
+2025-02-20,Imagination,0.87,response_data_20250220_follow-up_1.json
+2025-02-20,Family Flexibility,0.94,response_data_20250220_follow-up_1.json
+2025-02-20,Systematicity,0.7999999999999999,response_data_20250220_follow-up_1.json
+2025-04-10,Open-mindedness,0.8566666666666666,response_data_20250410_follow-up_2.json
+2025-04-10,Involvement,0.82,response_data_20250410_follow-up_2.json
+2025-04-10,Involvement,0.8466666666666667,response_data_20250410_follow-up_2.json
+2025-04-10,Involvement,0.8133333333333334,response_data_20250410_follow-up_2.json
+2025-04-10,Open-mindedness,0.9,response_data_20250410_follow-up_2.json
+2025-04-10,Creativity,0.8166666666666668,response_data_20250410_follow-up_2.json
+2025-04-10,Time Management,0.8133333333333334,response_data_20250410_follow-up_2.json
+2025-04-10,Time Management,0.8066666666666666,response_data_20250410_follow-up_2.json
+2025-04-10,Time Management,0.8133333333333334,response_data_20250410_follow-up_2.json
+2025-04-10,Evaluation,0.8266666666666667,response_data_20250410_follow-up_2.json
+2025-04-10,Open-mindedness,0.8333333333333334,response_data_20250410_follow-up_2.json
+2025-04-10,Evaluation,0.8666666666666667,response_data_20250410_follow-up_2.json
+2025-04-10,BIS,0.96,response_data_20250410_follow-up_2.json
+2025-04-10,Approach-Avoidance Style,0.8566666666666666,response_data_20250410_follow-up_2.json
+2025-04-10,Approach-Avoidance Style,0.8166666666666668,response_data_20250410_follow-up_2.json
+2025-04-10,Approach-Avoidance Style,0.7799999999999999,response_data_20250410_follow-up_2.json
+2025-04-10,Social Skills,0.8266666666666667,response_data_20250410_follow-up_2.json
+2025-04-10,Social Skills,0.8433333333333334,response_data_20250410_follow-up_2.json
+2025-04-10,Leadership,0.7633333333333333,response_data_20250410_follow-up_2.json
+2025-04-10,Leadership,0.7466666666666667,response_data_20250410_follow-up_2.json
+2025-04-10,Test Strategies,0.84,response_data_20250410_follow-up_2.json
+2025-04-10,Test Strategies,0.7966666666666667,response_data_20250410_follow-up_2.json
+2025-04-10,Conduct Problems,0.7633333333333333,response_data_20250410_follow-up_2.json
+2025-04-10,Conduct Problems,0.7233333333333333,response_data_20250410_follow-up_2.json
+2025-04-10,Creativity,0.7933333333333333,response_data_20250410_follow-up_2.json
+2025-04-10,Evaluation,0.8433333333333334,response_data_20250410_follow-up_2.json
+2025-04-10,Creativity,0.8433333333333334,response_data_20250410_follow-up_2.json
+2025-04-10,BIS,0.9,response_data_20250410_follow-up_2.json
+2025-04-10,Socialization,0.82,response_data_20250410_follow-up_2.json
+2025-04-10,Compromising,0.8966666666666666,response_data_20250410_follow-up_2.json
+2025-04-10,Compromising,0.84,response_data_20250410_follow-up_2.json
+2025-04-10,Compromising,0.8300000000000001,response_data_20250410_follow-up_2.json
+2025-04-10,Awareness,0.8233333333333333,response_data_20250410_follow-up_2.json
+2025-04-10,Awareness,0.7666666666666666,response_data_20250410_follow-up_2.json
+2025-04-10,Awareness,0.7933333333333333,response_data_20250410_follow-up_2.json
+2025-04-10,Conflict,0.7999999999999999,response_data_20250410_follow-up_2.json
+2025-04-10,Conflict,0.8066666666666666,response_data_20250410_follow-up_2.json
+2025-04-10,Conflict,0.8300000000000001,response_data_20250410_follow-up_2.json
+2025-04-10,Personal Distress,0.8066666666666666,response_data_20250410_follow-up_2.json
+2025-04-10,Personal Distress,0.87,response_data_20250410_follow-up_2.json
+2025-04-10,Personal Distress,0.8233333333333333,response_data_20250410_follow-up_2.json
+2025-04-10,Socialization,0.8233333333333333,response_data_20250410_follow-up_2.json
+2025-04-10,Truth-seeking,0.8233333333333333,response_data_20250410_follow-up_2.json
+2025-04-10,Socialization,0.8099999999999999,response_data_20250410_follow-up_2.json
+2025-04-10,Emotional Symptoms,0.7733333333333333,response_data_20250410_follow-up_2.json
+2025-04-10,Emotional Symptoms,0.7566666666666667,response_data_20250410_follow-up_2.json
+2025-04-10,Truth-seeking,0.8733333333333334,response_data_20250410_follow-up_2.json
+2025-04-10,Well-being,0.79,response_data_20250410_follow-up_2.json
+2025-04-10,Emotional Symptoms,0.71,response_data_20250410_follow-up_2.json
+2025-04-10,Well-being,0.7999999999999999,response_data_20250410_follow-up_2.json
+2025-04-10,Motor Skills,0.79,response_data_20250410_follow-up_2.json
+2025-04-10,Motor Skills,0.87,response_data_20250410_follow-up_2.json
+2025-04-10,Motor Skills,0.8333333333333334,response_data_20250410_follow-up_2.json
+2025-04-10,Truth-seeking,0.8833333333333333,response_data_20250410_follow-up_2.json
+2025-04-10,Well-being,0.7833333333333333,response_data_20250410_follow-up_2.json
+2025-06-15,Depression,0.9500000000000001,response_data_20250615_mid-year_assessment.json
+2025-06-15,Evaluation,0.91,response_data_20250615_mid-year_assessment.json
+2025-06-15,Evaluation,0.8433333333333334,response_data_20250615_mid-year_assessment.json
+2025-06-15,Evaluation,0.85,response_data_20250615_mid-year_assessment.json
+2025-06-15,Positive Affect,0.7000000000000001,response_data_20250615_mid-year_assessment.json
+2025-06-15,BAS Drive,0.7999999999999999,response_data_20250615_mid-year_assessment.json
+2025-06-15,Prosocial Behavior,0.7600000000000001,response_data_20250615_mid-year_assessment.json
+2025-06-15,Prosocial Behavior,0.7633333333333333,response_data_20250615_mid-year_assessment.json
+2025-06-15,Prosocial Behavior,0.79,response_data_20250615_mid-year_assessment.json
+2025-06-15,Depression,0.7166666666666667,response_data_20250615_mid-year_assessment.json
+2025-06-15,BAS Drive,0.8466666666666667,response_data_20250615_mid-year_assessment.json
+2025-06-15,Depression,0.8233333333333333,response_data_20250615_mid-year_assessment.json
+2025-06-15,Maturity of Judgment,0.84,response_data_20250615_mid-year_assessment.json
+2025-06-15,Concrete Experience,0.8633333333333333,response_data_20250615_mid-year_assessment.json
+2025-06-15,Concrete Experience,0.89,response_data_20250615_mid-year_assessment.json
+2025-06-15,Imagination,0.84,response_data_20250615_mid-year_assessment.json
+2025-06-15,Imagination,0.85,response_data_20250615_mid-year_assessment.json
+2025-06-15,Maturity of Judgment,0.8566666666666666,response_data_20250615_mid-year_assessment.json
+2025-06-15,Clarity,0.8133333333333334,response_data_20250615_mid-year_assessment.json
+2025-06-15,Clarity,0.77,response_data_20250615_mid-year_assessment.json
+2025-06-15,Family Cohesion,0.7733333333333334,response_data_20250615_mid-year_assessment.json
+2025-06-15,Family Cohesion,0.8166666666666668,response_data_20250615_mid-year_assessment.json
+2025-06-15,Emotional Stability,0.7766666666666667,response_data_20250615_mid-year_assessment.json
+2025-06-15,Emotional Stability,0.7399999999999999,response_data_20250615_mid-year_assessment.json
+2025-06-15,Positive Affect,0.7066666666666667,response_data_20250615_mid-year_assessment.json
+2025-06-15,Concrete Experience,0.8766666666666666,response_data_20250615_mid-year_assessment.json
+2025-06-15,Positive Affect,0.7000000000000001,response_data_20250615_mid-year_assessment.json
+2025-06-15,Autonomy,0.8466666666666667,response_data_20250615_mid-year_assessment.json
+2025-06-15,Autonomy,0.82,response_data_20250615_mid-year_assessment.json
+2025-06-15,Problem-Solving Confidence,0.8300000000000001,response_data_20250615_mid-year_assessment.json
+2025-06-15,Problem-Solving Confidence,0.8333333333333334,response_data_20250615_mid-year_assessment.json
+2025-06-15,Problem-Solving Confidence,0.87,response_data_20250615_mid-year_assessment.json
+2025-06-15,Expressive Suppression,0.8066666666666666,response_data_20250615_mid-year_assessment.json
+2025-06-15,Expressive Suppression,0.7633333333333333,response_data_20250615_mid-year_assessment.json
+2025-06-15,Expressive Suppression,0.8166666666666668,response_data_20250615_mid-year_assessment.json
+2025-06-15,Study Aids,0.8766666666666666,response_data_20250615_mid-year_assessment.json
+2025-06-15,Study Aids,0.8166666666666668,response_data_20250615_mid-year_assessment.json
+2025-06-15,Awareness,0.7933333333333333,response_data_20250615_mid-year_assessment.json
+2025-06-15,Awareness,0.8233333333333333,response_data_20250615_mid-year_assessment.json
+2025-06-15,Awareness,0.7666666666666666,response_data_20250615_mid-year_assessment.json
+2025-06-15,Performance-Avoidance,0.8366666666666666,response_data_20250615_mid-year_assessment.json
+2025-06-15,Study Aids,0.8833333333333333,response_data_20250615_mid-year_assessment.json
+2025-06-15,Performance-Avoidance,0.84,response_data_20250615_mid-year_assessment.json
+2025-06-15,Performance-Avoidance,0.8433333333333334,response_data_20250615_mid-year_assessment.json
+2025-06-15,Obliging,0.8333333333333334,response_data_20250615_mid-year_assessment.json
+2025-06-15,Obliging,0.8233333333333333,response_data_20250615_mid-year_assessment.json
+2025-06-15,Obliging,0.8099999999999999,response_data_20250615_mid-year_assessment.json
+2025-06-15,Role Orientation,0.8366666666666666,response_data_20250615_mid-year_assessment.json
+2025-06-15,Autonomy,0.7799999999999999,response_data_20250615_mid-year_assessment.json
+2025-06-15,Role Orientation,0.8233333333333333,response_data_20250615_mid-year_assessment.json
+2025-06-15,BIS,0.96,response_data_20250615_mid-year_assessment.json
+2025-06-15,BIS,0.8099999999999999,response_data_20250615_mid-year_assessment.json
+2025-06-15,BIS,0.7666666666666666,response_data_20250615_mid-year_assessment.json
+2025-06-15,Role Orientation,0.8666666666666667,response_data_20250615_mid-year_assessment.json
+2025-07-05,Performance-Avoidance,0.8366666666666666,response_data_20250705_assessment.json
+2025-07-05,Attention,0.8066666666666666,response_data_20250705_assessment.json
+2025-07-05,Attention,0.7133333333333334,response_data_20250705_assessment.json
+2025-07-05,Attention,0.75,response_data_20250705_assessment.json
+2025-07-05,Social Skills,0.7766666666666667,response_data_20250705_assessment.json
+2025-07-05,Social Skills,0.8300000000000001,response_data_20250705_assessment.json
+2025-07-05,Imagination,0.84,response_data_20250705_assessment.json
+2025-07-05,Imagination,0.85,response_data_20250705_assessment.json
+2025-07-05,Imagination,0.87,response_data_20250705_assessment.json
+2025-07-05,Performance-Avoidance,0.8433333333333334,response_data_20250705_assessment.json
+2025-07-05,Social Skills,0.7999999999999999,response_data_20250705_assessment.json
+2025-07-05,Dominating,0.75,response_data_20250705_assessment.json
+2025-07-05,Dominating,0.8733333333333334,response_data_20250705_assessment.json
+2025-07-05,Resilience,0.7633333333333333,response_data_20250705_assessment.json
+2025-07-05,Resilience,0.7999999999999999,response_data_20250705_assessment.json
+2025-07-05,Resilience,0.7533333333333333,response_data_20250705_assessment.json
+2025-07-05,Motivation,0.9133333333333334,response_data_20250705_assessment.json
+2025-07-05,Motivation,0.8099999999999999,response_data_20250705_assessment.json
+2025-07-05,Maturity of Judgment,0.84,response_data_20250705_assessment.json
+2025-07-05,Maturity of Judgment,0.8566666666666666,response_data_20250705_assessment.json
+2025-07-05,Open-mindedness,0.7433333333333333,response_data_20250705_assessment.json
+2025-07-05,Open-mindedness,0.8566666666666666,response_data_20250705_assessment.json
+2025-07-05,Care,0.8033333333333333,response_data_20250705_assessment.json
+2025-07-05,Care,0.8233333333333333,response_data_20250705_assessment.json
+2025-07-05,Truth-seeking,0.8266666666666667,response_data_20250705_assessment.json
+2025-07-05,Performance-Avoidance,0.84,response_data_20250705_assessment.json
+2025-07-05,Truth-seeking,0.8333333333333334,response_data_20250705_assessment.json
+2025-07-05,Clarity,0.8333333333333334,response_data_20250705_assessment.json
+2025-07-05,Attitude,0.7600000000000001,response_data_20250705_assessment.json
+2025-07-05,Daily Living Skills,0.86,response_data_20250705_assessment.json
+2025-07-05,Daily Living Skills,0.89,response_data_20250705_assessment.json
+2025-07-05,Daily Living Skills,0.8066666666666666,response_data_20250705_assessment.json
+2025-07-05,Acceptance,0.87,response_data_20250705_assessment.json
+2025-07-05,Acceptance,0.88,response_data_20250705_assessment.json
+2025-07-05,Acceptance,0.84,response_data_20250705_assessment.json
+2025-07-05,Well-being,0.7466666666666667,response_data_20250705_assessment.json
+2025-07-05,Truth-seeking,0.8533333333333334,response_data_20250705_assessment.json
+2025-07-05,Well-being,0.79,response_data_20250705_assessment.json
+2025-07-05,Inference,0.8066666666666666,response_data_20250705_assessment.json
+2025-07-05,Inference,0.8566666666666666,response_data_20250705_assessment.json
+2025-07-05,Inference,0.8099999999999999,response_data_20250705_assessment.json
+2025-07-05,Well-being,0.7999999999999999,response_data_20250705_assessment.json
+2025-07-05,Clarity,0.8233333333333333,response_data_20250705_assessment.json
+2025-07-05,Clarity,0.7633333333333333,response_data_20250705_assessment.json
+2025-07-05,Attitude,0.8466666666666667,response_data_20250705_assessment.json
+2025-07-05,Information Processing,0.84,response_data_20250705_assessment.json
+2025-07-05,Information Processing,0.8300000000000001,response_data_20250705_assessment.json
+2025-07-05,Information Processing,0.86,response_data_20250705_assessment.json
+2025-07-05,Attitude,0.8300000000000001,response_data_20250705_assessment.json
+2025-07-05,Socialization,0.8233333333333333,response_data_20250705_assessment.json
+2025-07-05,Socialization,0.8233333333333333,response_data_20250705_assessment.json
+2025-07-05,Emotional Stability,0.7766666666666667,response_data_20250705_assessment.json
+2025-07-05,Emotional Stability,0.7600000000000001,response_data_20250705_assessment.json
+2025-07-05,Emotional Stability,0.7466666666666667,response_data_20250705_assessment.json
+2025-07-05,Socialization,0.8233333333333333,response_data_20250705_assessment.json
+2025-08-05,Information Processing,0.84,response_data_20250805_follow-up_3.json
+2025-08-05,Information Processing,0.86,response_data_20250805_follow-up_3.json
+2025-08-05,Information Processing,0.8300000000000001,response_data_20250805_follow-up_3.json
+2025-08-05,Anger Management,0.7799999999999999,response_data_20250805_follow-up_3.json
+2025-08-05,Mastery-Avoidance,0.8533333333333334,response_data_20250805_follow-up_3.json
+2025-08-05,Anger Management,0.7266666666666666,response_data_20250805_follow-up_3.json
+2025-08-05,Mastery-Avoidance,0.9133333333333334,response_data_20250805_follow-up_3.json
+2025-08-05,Dominating,0.8099999999999999,response_data_20250805_follow-up_3.json
+2025-08-05,Dominating,0.8733333333333334,response_data_20250805_follow-up_3.json
+2025-08-05,Anger Management,0.77,response_data_20250805_follow-up_3.json
+2025-08-05,Daily Living Skills,0.89,response_data_20250805_follow-up_3.json
+2025-08-05,Self-Control,0.8566666666666666,response_data_20250805_follow-up_3.json
+2025-08-05,Daily Living Skills,0.86,response_data_20250805_follow-up_3.json
+2025-08-05,Behavioral Manifestation,0.8466666666666667,response_data_20250805_follow-up_3.json
+2025-08-05,Behavioral Manifestation,0.8066666666666666,response_data_20250805_follow-up_3.json
+2025-08-05,Behavioral Manifestation,0.8433333333333334,response_data_20250805_follow-up_3.json
+2025-08-05,Empathy,0.9333333333333332,response_data_20250805_follow-up_3.json
+2025-08-05,Empathy,0.9133333333333334,response_data_20250805_follow-up_3.json
+2025-08-05,Cognitive Skills,0.9,response_data_20250805_follow-up_3.json
+2025-08-05,Cognitive Skills,0.8433333333333334,response_data_20250805_follow-up_3.json
+2025-08-05,Maturity of Judgment,0.8233333333333333,response_data_20250805_follow-up_3.json
+2025-08-05,Maturity of Judgment,0.84,response_data_20250805_follow-up_3.json
+2025-08-05,Self-Control,0.7933333333333333,response_data_20250805_follow-up_3.json
+2025-08-05,Dominating,0.75,response_data_20250805_follow-up_3.json
+2025-08-05,Daily Living Skills,0.82,response_data_20250805_follow-up_3.json
+2025-08-05,Resilience,0.8233333333333333,response_data_20250805_follow-up_3.json
+2025-08-05,Goal Persistence,0.8433333333333334,response_data_20250805_follow-up_3.json
+2025-08-05,Resilience,0.7533333333333333,response_data_20250805_follow-up_3.json
+2025-08-05,Emotional Symptoms,0.7733333333333333,response_data_20250805_follow-up_3.json
+2025-08-05,Care,0.7666666666666666,response_data_20250805_follow-up_3.json
+2025-08-05,Care,0.7566666666666667,response_data_20250805_follow-up_3.json
+2025-08-05,Care,0.8033333333333333,response_data_20250805_follow-up_3.json
+2025-08-05,Attitude,0.8466666666666667,response_data_20250805_follow-up_3.json
+2025-08-05,Attitude,0.8300000000000001,response_data_20250805_follow-up_3.json
+2025-08-05,Attitude,0.7600000000000001,response_data_20250805_follow-up_3.json
+2025-08-05,Depression,0.7166666666666667,response_data_20250805_follow-up_3.json
+2025-08-05,Depression,0.8333333333333334,response_data_20250805_follow-up_3.json
+2025-08-05,Depression,0.7233333333333333,response_data_20250805_follow-up_3.json
+2025-08-05,Worry Management,0.7399999999999999,response_data_20250805_follow-up_3.json
+2025-08-05,Resilience,0.7799999999999999,response_data_20250805_follow-up_3.json
+2025-08-05,Worry Management,0.7999999999999999,response_data_20250805_follow-up_3.json
+2025-08-05,Goal Persistence,0.8133333333333334,response_data_20250805_follow-up_3.json
+2025-08-05,Goal Persistence,0.8933333333333334,response_data_20250805_follow-up_3.json
+2025-08-05,Prosocial Behavior,0.7633333333333333,response_data_20250805_follow-up_3.json
+2025-08-05,Prosocial Behavior,0.79,response_data_20250805_follow-up_3.json
+2025-08-05,Prosocial Behavior,0.7933333333333333,response_data_20250805_follow-up_3.json
+2025-08-05,Social Skills,0.8333333333333334,response_data_20250805_follow-up_3.json
+2025-08-05,Social Skills,0.7399999999999999,response_data_20250805_follow-up_3.json
+2025-08-05,Social Skills,0.8233333333333333,response_data_20250805_follow-up_3.json
+2025-08-05,Active Experimentation,0.8333333333333334,response_data_20250805_follow-up_3.json
+2025-08-05,Active Experimentation,0.8233333333333333,response_data_20250805_follow-up_3.json
+2025-08-05,Active Experimentation,0.8433333333333334,response_data_20250805_follow-up_3.json
+2025-08-05,Worry Management,0.7633333333333333,response_data_20250805_follow-up_3.json
+2025-08-05,Emotional Symptoms,0.73,response_data_20250805_follow-up_3.json
